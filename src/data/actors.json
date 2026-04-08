@@ -1,0 +1,225 @@
+[
+  {
+    "name": "Mohanlal",
+    "nameMalayalam": "മോഹൻലാൽ",
+    "fullName": "Mohanlal Viswanathan Nair",
+    "birthYear": 1960,
+    "birthPlace": "Elanthoor, Pathanamthitta, Kerala",
+    "debutFilm": "Manjil Virinja Pookkal (1980)",
+    "awards": [
+      "Padma Shri (2001)",
+      "Padma Bhushan (2019)",
+      "5× National Film Award for Best Actor",
+      "14× Kerala State Film Award for Best Actor"
+    ],
+    "notableFilms": ["Drishyam", "Lucifer", "Kireedam", "Spadikam", "Narasimham", "Pulimurugan"],
+    "rating": 9.2,
+    "bio": "Regarded as one of the greatest actors in Indian cinema. Known as the 'Complete Actor' for his versatility across comedy, action, and intense drama."
+  },
+  {
+    "name": "Mammootty",
+    "nameMalayalam": "മമ്മൂട്ടി",
+    "fullName": "Muhammad Kutty Panaparambil Ismail",
+    "birthYear": 1951,
+    "birthPlace": "Chempu, Kottayam, Kerala",
+    "debutFilm": "Anubhavangal Paalichakal (1971)",
+    "awards": [
+      "Padma Shri (1998)",
+      "Padma Bhushan (2022)",
+      "3× National Film Award for Best Actor",
+      "13× Kerala State Film Award for Best Actor"
+    ],
+    "notableFilms": ["Bramayugam", "Kaathal", "Mathilukal", "Vidheyan", "Oru Vadakkan Veeragatha"],
+    "rating": 9.1,
+    "bio": "One of the most decorated actors in Indian cinema, known as 'Megastar'. His career spans over five decades with remarkable range."
+  },
+  {
+    "name": "Fahadh Faasil",
+    "nameMalayalam": "ഫഹദ് ഫാസിൽ",
+    "fullName": "Fahadh Faasil",
+    "birthYear": 1983,
+    "birthPlace": "Alappuzha, Kerala",
+    "debutFilm": "Kaiyethum Doorath (2002)",
+    "awards": [
+      "3× Kerala State Film Award for Best Actor",
+      "2× Filmfare Award for Best Actor (Malayalam)",
+      "National Film Award for Best Supporting Actor (Pushpa)"
+    ],
+    "notableFilms": ["Kumbalangi Nights", "Maheshinte Prathikaaram", "Joji", "Aavesham", "Trance", "Thondimuthalum Driksakshiyum"],
+    "rating": 9.0,
+    "bio": "The defining actor of the Malayalam new wave, known for his naturalistic performances and unconventional role choices."
+  },
+  {
+    "name": "Dulquer Salmaan",
+    "nameMalayalam": "ദുൽഖർ സൽമാൻ",
+    "fullName": "Dulquer Salmaan Mammootty",
+    "birthYear": 1986,
+    "birthPlace": "Kochi, Kerala",
+    "debutFilm": "Second Show (2012)",
+    "awards": [
+      "Filmfare Award for Best Male Debut (South)",
+      "Kerala State Film Award for Best Actor"
+    ],
+    "notableFilms": ["Bangalore Days", "Charlie", "Ustad Hotel", "Varane Avashyamund", "King of Kotha"],
+    "rating": 8.5,
+    "bio": "Son of Mammootty, established himself as a pan-Indian star with his charm and versatility across multiple languages."
+  },
+  {
+    "name": "Prithviraj Sukumaran",
+    "nameMalayalam": "പൃഥ്വിരാജ് സുകുമാരൻ",
+    "fullName": "Prithviraj Sukumaran",
+    "birthYear": 1982,
+    "birthPlace": "Thiruvananthapuram, Kerala",
+    "debutFilm": "Nandanam (2002)",
+    "awards": [
+      "Kerala State Film Award for Best Actor",
+      "Filmfare Award for Best Actor (Malayalam)"
+    ],
+    "notableFilms": ["Aadujeevitham", "Lucifer", "Ayyappanum Koshiyum", "Kaapa", "Jana Gana Mana"],
+    "rating": 8.4,
+    "bio": "Actor-director who has successfully transitioned between commercial and art-house cinema. Son of late actor Sukumaran."
+  },
+  {
+    "name": "Tovino Thomas",
+    "nameMalayalam": "ടൊവിനോ തോമസ്",
+    "fullName": "Tovino Thomas",
+    "birthYear": 1989,
+    "birthPlace": "Irinjalakuda, Thrissur, Kerala",
+    "debutFilm": "Prabhuvinte Makkal (2011)",
+    "awards": [
+      "Kerala State Film Award for Best Actor",
+      "Filmfare Award for Best Actor (Malayalam)"
+    ],
+    "notableFilms": ["Minnal Murali", "2018", "Virus", "Uyare", "Anweshippin Kandethum"],
+    "rating": 8.3,
+    "bio": "Emerged as a leading star with his portrayal of Kerala's first superhero in Minnal Murali. Known for his action roles and dramatic depth."
+  },
+  {
+    "name": "Nivin Pauly",
+    "nameMalayalam": "നിവിൻ പോളി",
+    "fullName": "Nivin Pauly",
+    "birthYear": 1984,
+    "birthPlace": "Aluva, Ernakulam, Kerala",
+    "debutFilm": "Malarvadi Arts Club (2010)",
+    "awards": [
+      "Kerala State Film Award for Best Actor",
+      "Filmfare Award for Best Actor (Malayalam)"
+    ],
+    "notableFilms": ["Premam", "Bangalore Days", "Action Hero Biju", "Moothon", "Kanakam Kamini Kalaham"],
+    "rating": 8.2,
+    "bio": "The 'chocolate boy' of Malayalam cinema who proved his mettle with diverse roles from romantic leads to intense characters."
+  },
+  {
+    "name": "Manju Warrier",
+    "nameMalayalam": "മഞ്ജു വാര്യർ",
+    "fullName": "Manju Warrier",
+    "birthYear": 1978,
+    "birthPlace": "Nagercoil, Tamil Nadu (Kerala origin)",
+    "debutFilm": "Sakshyam (1995)",
+    "awards": [
+      "3× Kerala State Film Award for Best Actress",
+      "National Film Award Special Mention"
+    ],
+    "notableFilms": ["How Old Are You", "Lucifer", "Ayal Njanalla", "Jack N Jill", "Prathi Poovankozhi"],
+    "rating": 8.6,
+    "bio": "The undisputed queen of Malayalam cinema who made a stunning comeback in 2014 after a 14-year hiatus."
+  },
+  {
+    "name": "Parvathy Thiruvothu",
+    "nameMalayalam": "പാർവതി തിരുവോത്ത്",
+    "fullName": "Parvathy Thiruvothu Kottuvata",
+    "birthYear": 1988,
+    "birthPlace": "Kozhikode, Kerala",
+    "debutFilm": "Out of Syllabus (2006)",
+    "awards": [
+      "Kerala State Film Award for Best Actress",
+      "National Film Award for Best Actress (Uyare)"
+    ],
+    "notableFilms": ["Uyare", "Charlie", "Bangalore Days", "Virus", "Take Off"],
+    "rating": 8.5,
+    "bio": "One of the finest actresses of her generation, known for choosing powerful, women-centric roles."
+  },
+  {
+    "name": "Suraj Venjaramoodu",
+    "nameMalayalam": "സുരാജ് വെഞ്ഞാറമൂട്",
+    "fullName": "Suraj Venjaramoodu",
+    "birthYear": 1975,
+    "birthPlace": "Venjaramoodu, Thiruvananthapuram, Kerala",
+    "debutFilm": "Thalayanamanthram (2003)",
+    "awards": [
+      "2× National Film Award for Best Actor",
+      "4× Kerala State Film Award for Best Actor"
+    ],
+    "notableFilms": ["Android Kunjappan", "The Great Indian Kitchen", "Vikruthi", "Driving Licence"],
+    "rating": 8.4,
+    "bio": "Started as a mimicry artist and comedian, then stunned everyone by winning two National Awards for Best Actor."
+  },
+  {
+    "name": "Kunchacko Boban",
+    "nameMalayalam": "കുഞ്ചാക്കോ ബോബൻ",
+    "fullName": "Kunchacko Boban",
+    "birthYear": 1976,
+    "birthPlace": "Piravam, Ernakulam, Kerala",
+    "debutFilm": "Aniyathipravu (1997)",
+    "awards": [
+      "Kerala State Film Award for Best Actor"
+    ],
+    "notableFilms": ["Nayattu", "Virus", "Anjaam Pathiraa", "Ottu", "Bheemante Vazhi"],
+    "rating": 8.0,
+    "bio": "A '90s heartthrob who reinvented himself as a serious actor, delivering career-best performances in thrillers and dramas."
+  },
+  {
+    "name": "Soubin Shahir",
+    "nameMalayalam": "സൗബിൻ ഷാഹിർ",
+    "fullName": "Soubin Shahir",
+    "birthYear": 1983,
+    "birthPlace": "Aluva, Ernakulam, Kerala",
+    "debutFilm": "Salt N Pepper (2011)",
+    "awards": [
+      "Filmfare Award for Best Supporting Actor (Malayalam)"
+    ],
+    "notableFilms": ["Kumbalangi Nights", "Manjummel Boys", "Romancham", "Virus", "Parava"],
+    "rating": 8.1,
+    "bio": "Former assistant director turned actor who became one of Malayalam cinema's most beloved character actors."
+  },
+  {
+    "name": "Asif Ali",
+    "nameMalayalam": "ആസിഫ് അലി",
+    "fullName": "Asif Ali",
+    "birthYear": 1986,
+    "birthPlace": "Perinthalmanna, Malappuram, Kerala",
+    "debutFilm": "Ritu (2009)",
+    "awards": [],
+    "notableFilms": ["2018", "Virus", "Uyare", "Kettyolaan Ente Maalakha", "Level Cross"],
+    "rating": 7.8,
+    "bio": "Known for his boy-next-door appeal, he has carved a niche in both commercial and offbeat cinema."
+  },
+  {
+    "name": "Nazriya Nazim",
+    "nameMalayalam": "നസ്രിയ നസീം",
+    "fullName": "Nazriya Nazim Fahadh",
+    "birthYear": 1994,
+    "birthPlace": "Thiruvananthapuram, Kerala",
+    "debutFilm": "Maad Dad (2013)",
+    "awards": [
+      "Filmfare Award for Best Actress (Malayalam)"
+    ],
+    "notableFilms": ["Bangalore Days", "Trance", "Koode", "Ohm Shanthi Oshaana"],
+    "rating": 8.0,
+    "bio": "Instantly won hearts with her debut and became one of Malayalam cinema's most adored actresses. Married to Fahadh Faasil."
+  },
+  {
+    "name": "Anna Ben",
+    "nameMalayalam": "അന്ന ബെൻ",
+    "fullName": "Anna Ben",
+    "birthYear": 1996,
+    "birthPlace": "Thiruvananthapuram, Kerala",
+    "debutFilm": "Kumbalangi Nights (2019)",
+    "awards": [
+      "Kerala State Film Award Special Mention"
+    ],
+    "notableFilms": ["Kumbalangi Nights", "Helen", "Sara's", "Kunjeldho"],
+    "rating": 7.9,
+    "bio": "A rising star known for choosing strong, independent female characters in the new wave of Malayalam cinema."
+  }
+]

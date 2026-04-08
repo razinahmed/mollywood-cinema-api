@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Lijo Jose Pellissery",
+    "nameMalayalam": "ലിജോ ജോസ് പെല്ലിശ്ശേരി",
+    "birthYear": 1979,
+    "birthPlace": "Aluva, Ernakulam, Kerala",
+    "debutFilm": "Nayakan (2010)",
+    "signatureStyle": "Raw, visceral storytelling with minimal dialogue and powerful visual narratives",
+    "awards": ["National Film Award for Best Director", "Kerala State Film Award for Best Director"],
+    "filmography": ["Jallikattu", "Angamaly Diaries", "Ee.Ma.Yau", "Churuli", "Nanpakal Nerathu Mayakkam", "Malaikottai Vaaliban"]
+  },
+  {
+    "name": "Dileesh Pothan",
+    "nameMalayalam": "ദിലീഷ് പോത്തൻ",
+    "birthYear": 1980,
+    "birthPlace": "Meenachil, Kottayam, Kerala",
+    "debutFilm": "Maheshinte Prathikaaram (2016)",
+    "signatureStyle": "Slice-of-life narratives rooted in rural Kerala with understated humor and layered characters",
+    "awards": ["National Film Award for Best Director", "Kerala State Film Award for Best Director"],
+    "filmography": ["Maheshinte Prathikaaram", "Thondimuthalum Driksakshiyum", "Joji"]
+  },
+  {
+    "name": "Jeethu Joseph",
+    "nameMalayalam": "ജീത്തു ജോസഫ്",
+    "birthYear": 1979,
+    "birthPlace": "Kannur, Kerala",
+    "debutFilm": "Detective (2007)",
+    "signatureStyle": "Tightly crafted thrillers with unexpected plot twists and family dynamics",
+    "awards": ["Kerala State Film Award for Best Director", "Filmfare Best Director (Malayalam)"],
+    "filmography": ["Drishyam", "Drishyam 2", "Memories", "Kooman", "Neru"]
+  },
+  {
+    "name": "Aashiq Abu",
+    "nameMalayalam": "ആഷിഖ് അബു",
+    "birthYear": 1978,
+    "birthPlace": "Erattupetta, Kottayam, Kerala",
+    "debutFilm": "Daddy Cool (2001)",
+    "signatureStyle": "Socially conscious narratives blending commercial appeal with political commentary",
+    "awards": ["Kerala State Film Award for Best Director"],
+    "filmography": ["Virus", "22 Female Kottayam", "Salt N Pepper", "Rani Padmini", "Neelakasham Pachakadal Chuvanna Bhoomi"]
+  },
+  {
+    "name": "Anjali Menon",
+    "nameMalayalam": "അഞ്ജലി മേനോൻ",
+    "birthYear": 1981,
+    "birthPlace": "Thiruvananthapuram, Kerala",
+    "debutFilm": "Manjadikuru (2008)",
+    "signatureStyle": "Warm, ensemble-driven stories about relationships, nostalgia, and human connections",
+    "awards": ["Filmfare Best Director (Malayalam)"],
+    "filmography": ["Bangalore Days", "Ustad Hotel", "Koode", "Wonder Women"]
+  },
+  {
+    "name": "Basil Joseph",
+    "nameMalayalam": "ബേസിൽ ജോസഫ്",
+    "birthYear": 1990,
+    "birthPlace": "Irinjalakuda, Thrissur, Kerala",
+    "debutFilm": "Kunjiramayanam (2015)",
+    "signatureStyle": "High-energy entertainers with strong visual effects and superhero/fantasy elements",
+    "awards": [],
+    "filmography": ["Minnal Murali", "Jan-E-Man", "Kunjiramayanam", "Godha"]
+  },
+  {
+    "name": "Mahesh Narayanan",
+    "nameMalayalam": "മഹേഷ് നാരായണൻ",
+    "birthYear": 1977,
+    "birthPlace": "Kozhikode, Kerala",
+    "debutFilm": "Take Off (2017)",
+    "signatureStyle": "Gripping real-world thrillers with political undertones and technical brilliance",
+    "awards": ["Kerala State Film Award for Best Director"],
+    "filmography": ["Take Off", "C U Soon", "Malik", "Ariyippu"]
+  },
+  {
+    "name": "Rajeev Ravi",
+    "nameMalayalam": "രാജീവ് രവി",
+    "birthYear": 1971,
+    "birthPlace": "Thalassery, Kannur, Kerala",
+    "debutFilm": "Annayum Rasoolum (2013)",
+    "signatureStyle": "Gritty realism with a focus on marginalized communities and raw social commentary",
+    "awards": ["National Film Award for Best Cinematography (multiple)"],
+    "filmography": ["Annayum Rasoolum", "Kammatipaadam", "Thuramukham", "Kuttavum Shikshayum"]
+  },
+  {
+    "name": "Jude Anthany Joseph",
+    "nameMalayalam": "ജൂഡ് ആന്റണി ജോസഫ്",
+    "birthYear": 1985,
+    "birthPlace": "Aluva, Ernakulam, Kerala",
+    "debutFilm": "Ohm Shanthi Oshaana (2014)",
+    "signatureStyle": "Large-scale emotional dramas mixing commercial sensibility with real events",
+    "awards": ["Kerala State Film Award"],
+    "filmography": ["2018", "Sara's", "Ohm Shanthi Oshaana", "Oru Muthassi Gadha"]
+  },
+  {
+    "name": "Vysakh",
+    "nameMalayalam": "വൈശാഖ്",
+    "birthYear": 1977,
+    "birthPlace": "Thrissur, Kerala",
+    "debutFilm": "Pulival Kalyanam (2003)",
+    "signatureStyle": "Mass commercial entertainers with larger-than-life action sequences",
+    "awards": [],
+    "filmography": ["Pulimurugan", "Pokkiri Raja", "Mallu Singh", "Thrissur Pooram"]
+  },
+  {
+    "name": "Alphonse Puthren",
+    "nameMalayalam": "അൽഫോൻസ് പുത്രൻ",
+    "birthYear": 1979,
+    "birthPlace": "Ernakulam, Kerala",
+    "debutFilm": "Neram (2013)",
+    "signatureStyle": "Fast-paced, quirky editing with visual storytelling and non-linear narratives",
+    "awards": ["Filmfare Best Director (Malayalam)"],
+    "filmography": ["Premam", "Neram", "Gold"]
+  },
+  {
+    "name": "Anwar Rasheed",
+    "nameMalayalam": "അൻവർ റഷീദ്",
+    "birthYear": 1973,
+    "birthPlace": "Aluva, Ernakulam, Kerala",
+    "debutFilm": "Rajamanikyam (2005)",
+    "signatureStyle": "Polished, high-production-value films blending commercial appeal with artistic merit",
+    "awards": ["Kerala State Film Award for Best Director"],
+    "filmography": ["Ustad Hotel", "Trance", "Rajamanikyam", "Chotta Mumbai"]
+  },
+  {
+    "name": "Martin Prakkat",
+    "nameMalayalam": "മാർട്ടിൻ പ്രക്കാട്ട്",
+    "birthYear": 1975,
+    "birthPlace": "Kottayam, Kerala",
+    "debutFilm": "Best Actor (2010)",
+    "signatureStyle": "Character-driven stories with strong visual aesthetics and emotional depth",
+    "awards": [],
+    "filmography": ["Charlie", "Nayattu", "Best Actor"]
+  },
+  {
+    "name": "Jeo Baby",
+    "nameMalayalam": "ജിയോ ബേബി",
+    "birthYear": 1983,
+    "birthPlace": "Ernakulam, Kerala",
+    "debutFilm": "Kunju Daivam (2016)",
+    "signatureStyle": "Bold, socially provocative themes challenging patriarchy and orthodox traditions",
+    "awards": ["Kerala State Film Award"],
+    "filmography": ["The Great Indian Kitchen", "Kaathal: The Core", "Freedom Fight"]
+  },
+  {
+    "name": "Madhu C. Narayanan",
+    "nameMalayalam": "മധു സി. നാരായണൻ",
+    "birthYear": 1981,
+    "birthPlace": "Kochi, Kerala",
+    "debutFilm": "Kumbalangi Nights (2019)",
+    "signatureStyle": "Atmospheric, visually rich storytelling with strong ensemble casts",
+    "awards": ["Filmfare Best Director (Malayalam)"],
+    "filmography": ["Kumbalangi Nights"]
+  }
+]

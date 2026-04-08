@@ -1,0 +1,442 @@
+[
+  {
+    "title": "Drishyam",
+    "titleMalayalam": "ദൃശ്യം",
+    "year": 2013,
+    "genre": ["Thriller", "Drama"],
+    "director": "Jeethu Joseph",
+    "cast": [
+      { "actor": "Mohanlal", "role": "Georgekutty" },
+      { "actor": "Meena", "role": "Rani" },
+      { "actor": "Asha Sarath", "role": "Geetha Prabhakar" }
+    ],
+    "budget": 5000000,
+    "boxOffice": { "domestic": 75000000, "worldwide": 105000000 },
+    "rating": 8.3,
+    "language": "Malayalam",
+    "synopsis": "A man goes to extreme lengths to protect his family after an unexpected event threatens their peaceful existence."
+  },
+  {
+    "title": "Bangalore Days",
+    "titleMalayalam": "ബാംഗ്ലൂർ ഡേയ്‌സ്",
+    "year": 2014,
+    "genre": ["Drama", "Romance", "Comedy"],
+    "director": "Anjali Menon",
+    "cast": [
+      { "actor": "Dulquer Salmaan", "role": "Kuttan" },
+      { "actor": "Fahadh Faasil", "role": "Das" },
+      { "actor": "Nivin Pauly", "role": "Arjun" },
+      { "actor": "Nazriya Nazim", "role": "Natasha" },
+      { "actor": "Parvathy Thiruvothu", "role": "Sarah" }
+    ],
+    "budget": 8000000,
+    "boxOffice": { "domestic": 100000000, "worldwide": 150000000 },
+    "rating": 8.1,
+    "language": "Malayalam",
+    "synopsis": "Three cousins move to Bangalore to fulfill their dreams, discovering love, heartbreak, and the meaning of family."
+  },
+  {
+    "title": "Premam",
+    "titleMalayalam": "പ്രേമം",
+    "year": 2015,
+    "genre": ["Romance", "Drama", "Comedy"],
+    "director": "Alphonse Puthren",
+    "cast": [
+      { "actor": "Nivin Pauly", "role": "George" },
+      { "actor": "Sai Pallavi", "role": "Malar" },
+      { "actor": "Madonna Sebastian", "role": "Celine" },
+      { "actor": "Anupama Parameswaran", "role": "Mary" }
+    ],
+    "budget": 5500000,
+    "boxOffice": { "domestic": 120000000, "worldwide": 180000000 },
+    "rating": 8.0,
+    "language": "Malayalam",
+    "synopsis": "George experiences three phases of love across school, college, and adulthood in a small Kerala town."
+  },
+  {
+    "title": "Kumbalangi Nights",
+    "titleMalayalam": "കുമ്പളങ്ങി നൈറ്റ്‌സ്",
+    "year": 2019,
+    "genre": ["Drama", "Comedy", "Thriller"],
+    "director": "Madhu C. Narayanan",
+    "cast": [
+      { "actor": "Soubin Shahir", "role": "Saji" },
+      { "actor": "Shane Nigam", "role": "Bobby" },
+      { "actor": "Fahadh Faasil", "role": "Shammi" },
+      { "actor": "Sreenath Bhasi", "role": "Franky" }
+    ],
+    "budget": 4000000,
+    "boxOffice": { "domestic": 48000000, "worldwide": 75000000 },
+    "rating": 8.5,
+    "language": "Malayalam",
+    "synopsis": "Four dysfunctional brothers in Kumbalangi village navigate love, rivalry, and a menacing brother-in-law."
+  },
+  {
+    "title": "Jallikattu",
+    "titleMalayalam": "ജല്ലിക്കട്ട്",
+    "year": 2019,
+    "genre": ["Action", "Drama", "Thriller"],
+    "director": "Lijo Jose Pellissery",
+    "cast": [
+      { "actor": "Antony Varghese", "role": "Antony" },
+      { "actor": "Chemban Vinod Jose", "role": "Kuttachan" },
+      { "actor": "Sabumon Abdusamad", "role": "Varkey" }
+    ],
+    "budget": 3500000,
+    "boxOffice": { "domestic": 25000000, "worldwide": 40000000 },
+    "rating": 7.6,
+    "language": "Malayalam",
+    "synopsis": "A buffalo escapes from a slaughterhouse in a remote Kerala village, triggering a chaotic manhunt that reveals primal human nature."
+  },
+  {
+    "title": "The Great Indian Kitchen",
+    "titleMalayalam": "ദ ഗ്രേറ്റ് ഇന്ത്യൻ കിച്ചൺ",
+    "year": 2021,
+    "genre": ["Drama"],
+    "director": "Jeo Baby",
+    "cast": [
+      { "actor": "Nimisha Sajayan", "role": "Wife" },
+      { "actor": "Suraj Venjaramoodu", "role": "Husband" }
+    ],
+    "budget": 2000000,
+    "boxOffice": { "domestic": 15000000, "worldwide": 30000000 },
+    "rating": 8.2,
+    "language": "Malayalam",
+    "synopsis": "A newly married woman struggles against the patriarchal expectations of an orthodox household, confined to the kitchen."
+  },
+  {
+    "title": "Virus",
+    "titleMalayalam": "വൈറസ്",
+    "year": 2019,
+    "genre": ["Drama", "Thriller"],
+    "director": "Aashiq Abu",
+    "cast": [
+      { "actor": "Parvathy Thiruvothu", "role": "Dr. Annu" },
+      { "actor": "Tovino Thomas", "role": "Zakariya" },
+      { "actor": "Kunchacko Boban", "role": "Sulaiman" },
+      { "actor": "Asif Ali", "role": "Jishnu" }
+    ],
+    "budget": 7000000,
+    "boxOffice": { "domestic": 40000000, "worldwide": 60000000 },
+    "rating": 7.8,
+    "language": "Malayalam",
+    "synopsis": "Based on the true story of the 2018 Nipah virus outbreak in Kerala and the heroic efforts to contain it."
+  },
+  {
+    "title": "Lucifer",
+    "titleMalayalam": "ലൂസിഫർ",
+    "year": 2019,
+    "genre": ["Action", "Political", "Thriller"],
+    "director": "Prithviraj Sukumaran",
+    "cast": [
+      { "actor": "Mohanlal", "role": "Stephen Nedumpally / Ab'Ram Qureshi" },
+      { "actor": "Vivek Oberoi", "role": "Bobby" },
+      { "actor": "Manju Warrier", "role": "Priyadarshini" },
+      { "actor": "Tovino Thomas", "role": "Jathin Ramdas" }
+    ],
+    "budget": 25000000,
+    "boxOffice": { "domestic": 175000000, "worldwide": 250000000 },
+    "rating": 6.8,
+    "language": "Malayalam",
+    "synopsis": "After the death of a political leader, his enigmatic son-in-law rises to power amid political conspiracies."
+  },
+  {
+    "title": "Maheshinte Prathikaaram",
+    "titleMalayalam": "മഹേഷിന്റെ പ്രതികാരം",
+    "year": 2016,
+    "genre": ["Drama", "Comedy"],
+    "director": "Dileesh Pothan",
+    "cast": [
+      { "actor": "Fahadh Faasil", "role": "Mahesh" },
+      { "actor": "Aparna Balamurali", "role": "Jimsy" },
+      { "actor": "Soubin Shahir", "role": "Crispin" }
+    ],
+    "budget": 3000000,
+    "boxOffice": { "domestic": 35000000, "worldwide": 50000000 },
+    "rating": 8.1,
+    "language": "Malayalam",
+    "synopsis": "A small-town photographer vows not to wear slippers until he avenges a public humiliation."
+  },
+  {
+    "title": "Charlie",
+    "titleMalayalam": "ചാർലി",
+    "year": 2015,
+    "genre": ["Drama", "Romance", "Adventure"],
+    "director": "Martin Prakkat",
+    "cast": [
+      { "actor": "Dulquer Salmaan", "role": "Charlie" },
+      { "actor": "Parvathy Thiruvothu", "role": "Tessa" }
+    ],
+    "budget": 6000000,
+    "boxOffice": { "domestic": 65000000, "worldwide": 100000000 },
+    "rating": 7.9,
+    "language": "Malayalam",
+    "synopsis": "A spirited woman traces the life of an enigmatic traveler through the journal he left behind in her new apartment."
+  },
+  {
+    "title": "Ustad Hotel",
+    "titleMalayalam": "ഉസ്താദ് ഹോട്ടൽ",
+    "year": 2012,
+    "genre": ["Drama", "Comedy"],
+    "director": "Anwar Rasheed",
+    "cast": [
+      { "actor": "Dulquer Salmaan", "role": "Faizi" },
+      { "actor": "Thilakan", "role": "Uppupa (Karim)" },
+      { "actor": "Nithya Menen", "role": "Shahana" }
+    ],
+    "budget": 4500000,
+    "boxOffice": { "domestic": 50000000, "worldwide": 75000000 },
+    "rating": 8.2,
+    "language": "Malayalam",
+    "synopsis": "An aspiring chef discovers the true meaning of cooking and life through his grandfather's small restaurant."
+  },
+  {
+    "title": "Minnal Murali",
+    "titleMalayalam": "മിന്നൽ മുരളി",
+    "year": 2021,
+    "genre": ["Action", "Superhero", "Comedy"],
+    "director": "Basil Joseph",
+    "cast": [
+      { "actor": "Tovino Thomas", "role": "Murali / Minnal Murali" },
+      { "actor": "Guru Somasundaram", "role": "Shibu" }
+    ],
+    "budget": 20000000,
+    "boxOffice": { "domestic": 80000000, "worldwide": 120000000 },
+    "rating": 7.5,
+    "language": "Malayalam",
+    "synopsis": "A tailor in rural Kerala gains superpowers after being struck by lightning, but so does his nemesis."
+  },
+  {
+    "title": "Joji",
+    "titleMalayalam": "ജോജി",
+    "year": 2021,
+    "genre": ["Drama", "Crime", "Thriller"],
+    "director": "Dileesh Pothan",
+    "cast": [
+      { "actor": "Fahadh Faasil", "role": "Joji" },
+      { "actor": "Unnimaya Prasad", "role": "Bincy" },
+      { "actor": "Baburaj", "role": "Jomon" }
+    ],
+    "budget": 5000000,
+    "boxOffice": { "domestic": 0, "worldwide": 0 },
+    "rating": 7.5,
+    "language": "Malayalam",
+    "synopsis": "Loosely inspired by Macbeth, an engineering dropout plots to seize his wealthy father's estate in rural Kerala."
+  },
+  {
+    "title": "Nayattu",
+    "titleMalayalam": "നായാട്ട്",
+    "year": 2021,
+    "genre": ["Thriller", "Action"],
+    "director": "Martin Prakkat",
+    "cast": [
+      { "actor": "Kunchacko Boban", "role": "CI Michael" },
+      { "actor": "Joju George", "role": "Sundar" },
+      { "actor": "Nimisha Sajayan", "role": "Maniyan" }
+    ],
+    "budget": 4000000,
+    "boxOffice": { "domestic": 20000000, "worldwide": 35000000 },
+    "rating": 7.8,
+    "language": "Malayalam",
+    "synopsis": "Three police officers become fugitives after a politically motivated case turns them into scapegoats."
+  },
+  {
+    "title": "Hridayam",
+    "titleMalayalam": "ഹൃദയം",
+    "year": 2022,
+    "genre": ["Romance", "Drama", "Coming-of-age"],
+    "director": "Vineeth Sreenivasan",
+    "cast": [
+      { "actor": "Pranav Mohanlal", "role": "Arun" },
+      { "actor": "Kalyani Priyadarshan", "role": "Darshana" },
+      { "actor": "Darshana Rajendran", "role": "Nithya" }
+    ],
+    "budget": 15000000,
+    "boxOffice": { "domestic": 110000000, "worldwide": 160000000 },
+    "rating": 7.6,
+    "language": "Malayalam",
+    "synopsis": "A coming-of-age story spanning college life, love, loss, and self-discovery in Chennai and Kerala."
+  },
+  {
+    "title": "Manjummel Boys",
+    "titleMalayalam": "മഞ്ഞുമ്മൽ ബോയ്‌സ്",
+    "year": 2024,
+    "genre": ["Thriller", "Adventure", "Drama"],
+    "director": "Chidambaram",
+    "cast": [
+      { "actor": "Soubin Shahir", "role": "Kuttan" },
+      { "actor": "Sreenath Bhasi", "role": "Subhash" },
+      { "actor": "Balu Varghese", "role": "Balu" }
+    ],
+    "budget": 12000000,
+    "boxOffice": { "domestic": 200000000, "worldwide": 350000000 },
+    "rating": 8.0,
+    "language": "Malayalam",
+    "synopsis": "Based on a true incident where a group of friends from Manjummel must rescue one of their own trapped in Guna Caves."
+  },
+  {
+    "title": "Aavesham",
+    "titleMalayalam": "ആവേശം",
+    "year": 2024,
+    "genre": ["Action", "Comedy", "Crime"],
+    "director": "Jithu Madhavan",
+    "cast": [
+      { "actor": "Fahadh Faasil", "role": "Ranga" },
+      { "actor": "Hipster", "role": "Anand" },
+      { "actor": "Sajin Gopu", "role": "Bibi" }
+    ],
+    "budget": 15000000,
+    "boxOffice": { "domestic": 150000000, "worldwide": 225000000 },
+    "rating": 7.8,
+    "language": "Malayalam",
+    "synopsis": "Three engineering students befriend a flamboyant gangster in Bangalore who becomes their unlikely mentor."
+  },
+  {
+    "title": "Uyare",
+    "titleMalayalam": "ഉയരെ",
+    "year": 2019,
+    "genre": ["Drama"],
+    "director": "Manu Ashokan",
+    "cast": [
+      { "actor": "Parvathy Thiruvothu", "role": "Pallavi Raveendran" },
+      { "actor": "Tovino Thomas", "role": "Govind" },
+      { "actor": "Asif Ali", "role": "Vishal" }
+    ],
+    "budget": 4000000,
+    "boxOffice": { "domestic": 30000000, "worldwide": 50000000 },
+    "rating": 7.7,
+    "language": "Malayalam",
+    "synopsis": "An aspiring pilot survives an acid attack and fights to reclaim her dreams against all odds."
+  },
+  {
+    "title": "Trance",
+    "titleMalayalam": "ട്രാൻസ്",
+    "year": 2020,
+    "genre": ["Drama", "Thriller"],
+    "director": "Anwar Rasheed",
+    "cast": [
+      { "actor": "Fahadh Faasil", "role": "Viju Prasad" },
+      { "actor": "Nazriya Nazim", "role": "Esther" }
+    ],
+    "budget": 18000000,
+    "boxOffice": { "domestic": 35000000, "worldwide": 55000000 },
+    "rating": 6.9,
+    "language": "Malayalam",
+    "synopsis": "A motivational speaker is groomed to become a fake pastor, spiraling into a world of deception and excess."
+  },
+  {
+    "title": "2018",
+    "titleMalayalam": "2018",
+    "year": 2023,
+    "genre": ["Drama", "Disaster"],
+    "director": "Jude Anthany Joseph",
+    "cast": [
+      { "actor": "Tovino Thomas", "role": "Anoop" },
+      { "actor": "Kunchacko Boban", "role": "Rajan" },
+      { "actor": "Asif Ali", "role": "Aji" }
+    ],
+    "budget": 25000000,
+    "boxOffice": { "domestic": 250000000, "worldwide": 410000000 },
+    "rating": 8.4,
+    "language": "Malayalam",
+    "synopsis": "Based on the devastating Kerala floods of 2018, depicting the resilience and unity of the people during the disaster."
+  },
+  {
+    "title": "Bramayugam",
+    "titleMalayalam": "ബ്രഹ്മയുഗം",
+    "year": 2024,
+    "genre": ["Horror", "Period", "Drama"],
+    "director": "Rahul Sadasivan",
+    "cast": [
+      { "actor": "Mammootty", "role": "Kodumon Potti" },
+      { "actor": "Arjun Ashokan", "role": "Thevan" },
+      { "actor": "Sidharth Bharathan", "role": "Paaniyan" }
+    ],
+    "budget": 10000000,
+    "boxOffice": { "domestic": 65000000, "worldwide": 100000000 },
+    "rating": 7.9,
+    "language": "Malayalam",
+    "synopsis": "A folk singer takes shelter in a mysterious manor controlled by an enigmatic landlord in 17th century Kerala."
+  },
+  {
+    "title": "Aadujeevitham",
+    "titleMalayalam": "ആടുജീവിതം",
+    "year": 2024,
+    "genre": ["Drama", "Survival"],
+    "director": "Blessy",
+    "cast": [
+      { "actor": "Prithviraj Sukumaran", "role": "Najeeb Muhammad" },
+      { "actor": "Amala Paul", "role": "Sainu" },
+      { "actor": "Jimmy Jean-Louis", "role": "Hakeem" }
+    ],
+    "budget": 45000000,
+    "boxOffice": { "domestic": 100000000, "worldwide": 180000000 },
+    "rating": 7.5,
+    "language": "Malayalam",
+    "synopsis": "Based on the bestselling novel, a Malayali migrant worker is enslaved as a goatherd in the Saudi Arabian desert."
+  },
+  {
+    "title": "Kaathal: The Core",
+    "titleMalayalam": "കാതൽ: ദ കോർ",
+    "year": 2023,
+    "genre": ["Drama"],
+    "director": "Jeo Baby",
+    "cast": [
+      { "actor": "Mammootty", "role": "Mathew Devassy" },
+      { "actor": "Jyothika", "role": "Omana" }
+    ],
+    "budget": 8000000,
+    "boxOffice": { "domestic": 30000000, "worldwide": 50000000 },
+    "rating": 7.3,
+    "language": "Malayalam",
+    "synopsis": "A closeted panchayat president's secret threatens to unravel his family and political career."
+  },
+  {
+    "title": "Romancham",
+    "titleMalayalam": "രോമാഞ്ചം",
+    "year": 2023,
+    "genre": ["Horror", "Comedy"],
+    "director": "Jithu Madhavan",
+    "cast": [
+      { "actor": "Soubin Shahir", "role": "Anto" },
+      { "actor": "Arjun Ashokan", "role": "Jimmy" }
+    ],
+    "budget": 3000000,
+    "boxOffice": { "domestic": 35000000, "worldwide": 55000000 },
+    "rating": 7.4,
+    "language": "Malayalam",
+    "synopsis": "A group of bachelors living together accidentally summon a spirit through a coin game, leading to hilarious chaos."
+  },
+  {
+    "title": "RDX: Robert Dony Xavier",
+    "titleMalayalam": "ആർ.ഡി.എക്സ്",
+    "year": 2023,
+    "genre": ["Action", "Comedy"],
+    "director": "Nahas Hidayath",
+    "cast": [
+      { "actor": "Shane Nigam", "role": "Robert" },
+      { "actor": "Antony Varghese", "role": "Dony" },
+      { "actor": "Neeraj Madhav", "role": "Xavier" }
+    ],
+    "budget": 8000000,
+    "boxOffice": { "domestic": 70000000, "worldwide": 115000000 },
+    "rating": 7.2,
+    "language": "Malayalam",
+    "synopsis": "Three friends with troubled pasts unite to take on a ruthless criminal underworld in Kerala."
+  },
+  {
+    "title": "Vazhakku En Muthuraman",
+    "titleMalayalam": "വഴക്ക് എൻ മുത്തുരാമൻ",
+    "year": 2024,
+    "genre": ["Comedy", "Drama"],
+    "director": "Sanal V Devan",
+    "cast": [
+      { "actor": "Suraj Venjaramoodu", "role": "Muthuraman" }
+    ],
+    "budget": 4000000,
+    "boxOffice": { "domestic": 20000000, "worldwide": 35000000 },
+    "rating": 7.1,
+    "language": "Malayalam",
+    "synopsis": "A quirky courtroom drama centered around an eccentric litigant with a passion for filing cases."
+  }
+]
